@@ -82,16 +82,16 @@ sequenceDiagram
     else answered
         U->>S: posted rows not stored yet (same posted date and amount)
         U->>L: their entries, categorized by the rules
-        U->>S: each pending transaction, as an alert; when it was asked
+        U->>S: each pending transaction, as an alert, and when it was asked
     end
-    U->>U: categories set on pending entries become rules; Claude for new merchants
+    U->>U: categories set on pending entries become rules, and Claude sorts new merchants
     U->>L: pending.beancount: what SimpleFIN last listed
     U->>L: brokerage holdings from SimpleFIN's answer
     U->>U: every row once, bean-check, each balance against the bank's
     U->>U: Sure made to match the ledger
     C->>N: new pending purchases, banks to sign in to again, balances that differ
     N->>S: which keys were already announced?
-    N->>N: one POST per kind, most urgent first; keys recorded once ntfy accepts
+    N->>N: one POST per kind, most urgent first, keys recorded once ntfy accepts
 ```
 
 ## Reports and the summary
