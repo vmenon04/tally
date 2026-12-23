@@ -22,12 +22,12 @@ Budgeting apps keep your history in their own database, in their own format, for
 
 ## What you get out of it
 
-![Made-up demo data in Fava: monthly income and spending by category](images/fava-demo.png)
-
 - **The ledger itself,** browsable and editable in [Fava](https://beancount.github.io/fava/), Beancount's web interface.
 - **A weekly summary** of the week's purchases against your plan, each category's month so far, what to look out for, and what's coming up. It can be emailed, and Claude can add a short note of advice and, once a month, a review of the month before.
 - **Push notifications** to your phone through [ntfy](https://ntfy.sh): new pending purchases, a bank that needs you to sign in again, a balance that doesn't match, a bridge that has stopped answering. They carry headlines and counts only, never merchants or amounts.
 - **Optionally, a web and phone app,** [Sure](https://github.com/we-promise/sure), kept in step with the ledger, with a chat that answers questions from your ledger.
+
+![The made-up demo in Sure: a month's income flowing into spending categories](images/sure-demo.png)
 
 ## What leaves your machine
 

@@ -16,7 +16,10 @@ A personal finance tracker that keeps your money in a plain-text
 Optional extras: an emailed weekly summary, push notifications to your phone, a web and phone UI
 through [Sure](https://github.com/we-promise/sure), and running it all on a home server.
 
-![The made-up demo ledger in Fava: monthly income and spending by category](docs/images/fava-demo.png)
+![The made-up demo in Sure: a month's income flowing into spending categories](docs/images/sure-demo.png)
+
+*The made-up demo in Sure, the optional web and phone app. Without it, you browse the same
+ledger in Fava.*
 
 ## Try it with made-up data
 
