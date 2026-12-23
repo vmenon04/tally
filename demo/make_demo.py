@@ -61,10 +61,10 @@ SURE_ACCOUNTS = {
 # Run in Sure (rails runner): a family, its signed-in user, the accounts and an API key.
 SURE_SETUP = """
 spec = JSON.parse(ENV.fetch("DEMO"))
-family = Family.create!(name: "Demo", currency: "USD", locale: "en", country: "US",
+family = Family.create!(name: "Doe household", currency: "USD", locale: "en", country: "US",
                         timezone: spec["timezone"], date_format: "%m/%d/%Y")
 user = family.users.create!(email: spec["email"], password: spec["password"], role: "admin",
-                            first_name: "Demo", last_name: "User", onboarded_at: Time.current)
+                            first_name: "Alex", last_name: "Doe", onboarded_at: Time.current)
 spec["accounts"].each do |a|
   attributes = { owner: user, name: a["name"], balance: a["balance"].to_d, currency: "USD",
                  accountable_type: a["type"],
