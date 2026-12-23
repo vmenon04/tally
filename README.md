@@ -1,8 +1,6 @@
 # tally
 
 [![CI](https://github.com/vmenon04/tally/actions/workflows/ci.yml/badge.svg)](https://github.com/vmenon04/tally/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)
 
 A personal finance tracker that keeps your money in a plain-text
 [Beancount](https://beancount.github.io/) ledger you own.
@@ -18,26 +16,18 @@ A personal finance tracker that keeps your money in a plain-text
 Optional extras: an emailed weekly summary, push notifications to your phone, a web and phone UI
 through [Sure](https://github.com/we-promise/sure), and running it all on a home server.
 
-## Get started
+![The made-up demo ledger in Fava: monthly income and spending by category](docs/images/fava-demo.png)
 
-You need git, [uv](https://docs.astral.sh/uv/) and a SimpleFIN Bridge account.
+## Try it with made-up data
+
+To look around first, or to record a demo without showing your own money, make a folder of
+invented accounts and transactions and point tally at it. You need git and
+[uv](https://docs.astral.sh/uv/):
 
 ```sh
 git clone https://github.com/vmenon04/tally.git
 cd tally
 uv sync
-cp -R example data
-```
-
-Then follow [Getting started](docs/getting-started.md) to link your accounts and run your first
-sync. It takes about half an hour.
-
-## Try it with made-up data
-
-To look around first, or to record a demo without showing your own money, make a folder of
-invented accounts and transactions and point tally at it:
-
-```sh
 uv run python demo/make_demo.py /tmp/tally-demo
 export TALLY_DATA_DIR=/tmp/tally-demo TALLY_SECRETS_DIR=/tmp/tally-demo/secrets
 uv run tally summary
@@ -58,6 +48,18 @@ That starts a Sure of its own in Docker at http://127.0.0.1:3201, apart from any
 fills it through the same sync. Sign in as `demo@example.com` with the password `tally-demo`.
 The script prints the command that removes it afterwards.
 
+## Get started
+
+You need git, [uv](https://docs.astral.sh/uv/) and a SimpleFIN Bridge account. Clone tally as
+above, then in its folder:
+
+```sh
+cp -R example data
+```
+
+Then follow [Getting started](docs/getting-started.md) to link your accounts and run your first
+sync. It takes about half an hour.
+
 ## Docs
 
 - [Getting started](docs/getting-started.md): set it up on your own computer
@@ -71,4 +73,5 @@ The script prints the command that removes it afterwards.
 
 I built tally for my banks and my server, but nothing about them is in the code: your settings,
 secrets and accounts all live in your own `data/` and `secrets/` folders. It's shared as is,
-under the MIT license. There are no releases; `main` is what's current.
+under the MIT license. Each version tag gets a Docker image, `ghcr.io/vmenon04/tally:<version>`,
+published by CI; `main` is what's current.
