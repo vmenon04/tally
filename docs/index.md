@@ -22,6 +22,8 @@ Budgeting apps keep your history in their own database, in their own format, for
 
 ## What you get out of it
 
+![Made-up demo data in Fava: monthly income and spending by category](images/fava-demo.png)
+
 - **The ledger itself,** browsable and editable in [Fava](https://beancount.github.io/fava/), Beancount's web interface.
 - **A weekly summary** of the week's purchases against your plan, each category's month so far, what to look out for, and what's coming up. It can be emailed, and Claude can add a short note of advice and, once a month, a review of the month before.
 - **Push notifications** to your phone through [ntfy](https://ntfy.sh): new pending purchases, a bank that needs you to sign in again, a balance that doesn't match, a bridge that has stopped answering. They carry headlines and counts only, never merchants or amounts.
@@ -35,4 +37,4 @@ Your banks' data reaches tally through SimpleFIN Bridge. The ledger stays in you
 
 On your own computer, tally is a command you run when you like. On a home server it runs in Docker, syncing every two hours and emailing the summary on Sunday evenings. The containers run as a user with no login, no sudo and no Docker access, and can write only to tally's data folder. See [running it on a server](server.md).
 
-The code is open source under the MIT licence: [github.com/vmenon04/tally](https://github.com/vmenon04/tally). There are no releases; `main` is what's current.
+The code is open source under the MIT licence: [github.com/vmenon04/tally](https://github.com/vmenon04/tally). Each version tag gets a Docker image, `ghcr.io/vmenon04/tally:<version>`, published by CI; `main` is what's current.
